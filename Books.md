@@ -1,0 +1,14 @@
+# Books
+
+## Product Specification & Design
+ - Impact Mapping _G. Adzic_
+ - User Story Mapping _J. Patton_
+ - Event Storming _A. Brandolini_
+
+## Project & Team Management
+ - The Mythical Man Month _F. Brooks_
+ - Peopleware _T. Demarco & T. Lister_
+ - Scrum & XP From the Trenches _H. Kniberg_ (freely available online)
+
+## Computer Science basics
+ - Structure and Interpretation of Computer Programs _Hal Abelson's & Jerry Sussman's_ (freely available online)
