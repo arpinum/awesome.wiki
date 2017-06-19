@@ -12,3 +12,8 @@
 
 ## Computer Science basics
  - Structure and Interpretation of Computer Programs _Hal Abelson's & Jerry Sussman's_ (freely available online)
+
+## Languages
+
+### Javascript
+ - JavaScript Allongé, the "Six" Edition _Reg “raganwald” Braithwaite_ (freely available online)
