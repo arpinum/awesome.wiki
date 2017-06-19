@@ -13,6 +13,12 @@
 ## Computer Science basics
  - Structure and Interpretation of Computer Programs _Hal Abelson's & Jerry Sussman's_ (freely available online)
 
+## Domain Driven Design
+ - Domain-Driven Design: Tackling Complexity in the Heart of Software _Eric Evans_
+ - Domain-Driven Design Distilled _Vaughn Vernon_
+ - Implementing Domain-Driven Design _Vaughn Vernon_
+ - Patterns, Principles, and Practices of Domain-Driven Design _Scott Millett_
+
 ## Languages
 
 ### Javascript
