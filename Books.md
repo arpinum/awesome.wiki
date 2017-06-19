@@ -17,3 +17,6 @@
 
 ### Javascript
  - JavaScript Allongé, the "Six" Edition _Reg “raganwald” Braithwaite_ (freely available online)
+
+### Ruby
+ - The Well-Grounded Rubyist _David A. Black_
