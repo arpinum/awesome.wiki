@@ -17,6 +17,7 @@
  - Domain-Driven Design: Tackling Complexity in the Heart of Software _Eric Evans_
  - Domain-Driven Design Distilled _Vaughn Vernon_
  - Implementing Domain-Driven Design _Vaughn Vernon_
+ - Domain Driven Design Quickly _InfoQ_ (freely available online)
  - Patterns, Principles, and Practices of Domain-Driven Design _Scott Millett_
 
 ## Languages
