@@ -45,5 +45,8 @@
  - Effective Java _Joshua Bloch_
  - Core Java for the Impatient _Cay S. Horstmann_
 
+### Clojure
+ - Clojure for the Brave and True _Daniel Higginbotham_
+
 ### SQL
  - SQL Performance Explained: Everything Developers Need to Know about SQL _Markus Winand_
