@@ -9,6 +9,8 @@
  - The Mythical Man Month _F. Brooks_
  - Peopleware _T. Demarco & T. Lister_
  - Scrum & XP From the Trenches _H. Kniberg_ (freely available online)
+ - the art of software development _Michael J. Sullivan_
+ - Extreme Programming Explained: Embrace Change _Kent Beck & Cynthia Andres_ 
 
 ## Computer Science basics
  - Structure and Interpretation of Computer Programs _Hal Abelson's & Jerry Sussman's_ (freely available online)
