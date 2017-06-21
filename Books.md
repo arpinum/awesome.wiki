@@ -20,6 +20,19 @@
  - Domain Driven Design Quickly _InfoQ_ (freely available online)
  - Patterns, Principles, and Practices of Domain-Driven Design _Scott Millett_
 
+## Code design
+ - Clean Code _Robert Cecil Martin_
+ - Code Complete 2 _Steve McConnell_
+
+### Refactoring
+ - Working Effectively with Legacy Code _Michael C. Feathers_
+ - Refactoring _Martin Fowler & Kent Beck_
+
+## Career / professionalism
+ - The Pragmatic Programmer _Andy Hunt & Dave Thomas_
+ - The Clean Coder: A Code of Conduct for Professional Programmers _Robert Cecil Martin_
+ - The Software Craftsman: Professionalism, Pragmatism, Pride _Sandro Mancuso_
+
 ## Languages
 
 ### Javascript
@@ -27,3 +40,10 @@
 
 ### Ruby
  - The Well-Grounded Rubyist _David A. Black_
+
+### Java
+ - Effective Java _Joshua Bloch_
+ - Core Java for the Impatient _Cay S. Horstmann_
+
+### SQL
+ - SQL Performance Explained: Everything Developers Need to Know about SQL _Markus Winand_
