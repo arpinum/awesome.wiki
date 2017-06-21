@@ -6,7 +6,6 @@
  - Event Storming _A. Brandolini_
 
 ## Project & Team Management
- - Extreme Programming Explained: Embrace Change, 2nd Edition _Kent Beck_
  - The Mythical Man Month _F. Brooks_
  - Peopleware _T. Demarco & T. Lister_
  - Scrum & XP From the Trenches _H. Kniberg_ (freely available online)
