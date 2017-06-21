@@ -34,7 +34,7 @@
  - The Pragmatic Programmer _Andy Hunt & Dave Thomas_
  - The Clean Coder: A Code of Conduct for Professional Programmers _Robert Cecil Martin_
  - The Software Craftsman: Professionalism, Pragmatism, Pride _Sandro Mancuso_
- - The Zen Programmer _C. Grobmeier_
+ - The Zen Programmer _Christian Grobmeier_
  - Team Geek: A Software Developer's Guide to Working Well with Others  Brian W. Fitzpatrick, Ben Collins-Sussman
 
 ## Architecture
