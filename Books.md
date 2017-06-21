@@ -1,5 +1,3 @@
-# Books
-
 ## Product Specification & Design
  - Impact Mapping _G. Adzic_
  - User Story Mapping _J. Patton_
