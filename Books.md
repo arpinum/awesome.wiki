@@ -63,3 +63,9 @@
 
 ### SQL
  - SQL Performance Explained: Everything Developers Need to Know about SQL _Markus Winand_
+
+# Cryptocurrencies
+
+## Bitcoin
+ - Mastering Bitcoin: Unlocking Digital Cryptocurrencies _Andreas M. Antonopoulos_
+ - Bitcoin. La monnaie acéphale (FR) _Jacques Favier / Adli Takkal Bataille_
