@@ -33,6 +33,11 @@
  - The Clean Coder: A Code of Conduct for Professional Programmers _Robert Cecil Martin_
  - The Software Craftsman: Professionalism, Pragmatism, Pride _Sandro Mancuso_
 
+## Architecture
+
+### REST
+ - RESTful Web Services _Leonard Richardson & Sam Ruby_
+
 ## Languages
 
 ### Javascript
