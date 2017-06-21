@@ -38,6 +38,9 @@
 ### REST
  - RESTful Web Services _Leonard Richardson & Sam Ruby_
 
+### CQRS
+ - CQRS Documents _Greg Young_ (freely available online)
+
 ## Languages
 
 ### Javascript
