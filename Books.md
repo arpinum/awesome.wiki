@@ -6,7 +6,7 @@
  - Event Storming _A. Brandolini_
 
 ## Project & Team Management
- - Extreme Programming Explained: Embrace Change, 2nd Edition _K. Beck
+ - Extreme Programming Explained: Embrace Change, 2nd Edition _K. Beck_
  - The Mythical Man Month _F. Brooks_
  - Peopleware _T. Demarco & T. Lister_
  - Scrum & XP From the Trenches _H. Kniberg_ (freely available online)
@@ -35,6 +35,7 @@
  - The Pragmatic Programmer _Andy Hunt & Dave Thomas_
  - The Clean Coder: A Code of Conduct for Professional Programmers _Robert Cecil Martin_
  - The Software Craftsman: Professionalism, Pragmatism, Pride _Sandro Mancuso_
+ - The Zen Programmer: _C. Grobmeier_
 
 ## Architecture
 
