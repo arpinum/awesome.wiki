@@ -26,6 +26,9 @@
  - Clean Code _Robert Cecil Martin_
  - Code Complete 2 _Steve McConnell_
 
+### TDD
+ - Test Driven Development: By Example _Kent Beck_
+
 ### Refactoring
  - Working Effectively with Legacy Code _Michael C. Feathers_
  - Refactoring _Martin Fowler & Kent Beck_
