@@ -11,6 +11,7 @@
  - Scrum & XP From the Trenches _H. Kniberg_ (freely available online)
  - The Art of Agile Development: Pragmatic Guide to Agile Software Development _Lisa Crispin & Janet Gregory_
  - Extreme Programming Explained: Embrace Change _Kent Beck & Cynthia Andres_ 
+ - Lean Software Development: An Agile Toolkit Agile Toolkit Mary Poppendieck, Tom Poppendieck
 
 ## Computer Science basics
  - Structure and Interpretation of Computer Programs _Hal Abelson's & Jerry Sussman's_ (freely available online)
