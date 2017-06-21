@@ -12,6 +12,7 @@
  - The Art of Agile Development: Pragmatic Guide to Agile Software Development _Lisa Crispin & Janet Gregory_
  - Extreme Programming Explained: Embrace Change _Kent Beck & Cynthia Andres_ 
  - Lean Software Development: An Agile Toolkit Agile Toolkit Mary Poppendieck, Tom Poppendieck
+ - Team Geek: A Software Developer's Guide to Working Well with Others  Brian W. Fitzpatrick, Ben Collins-Sussman
 
 ## Computer Science basics
  - Structure and Interpretation of Computer Programs _Hal Abelson's & Jerry Sussman's_ (freely available online)
@@ -36,7 +37,6 @@
  - The Clean Coder: A Code of Conduct for Professional Programmers _Robert Cecil Martin_
  - The Software Craftsman: Professionalism, Pragmatism, Pride _Sandro Mancuso_
  - The Zen Programmer _Christian Grobmeier_
- - Team Geek: A Software Developer's Guide to Working Well with Others  Brian W. Fitzpatrick, Ben Collins-Sussman
 
 ## Architecture
 
