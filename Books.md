@@ -9,8 +9,8 @@
  - Scrum & XP From the Trenches _H. Kniberg_ (freely available online)
  - The Art of Agile Development: Pragmatic Guide to Agile Software Development _Lisa Crispin & Janet Gregory_
  - Extreme Programming Explained: Embrace Change _Kent Beck & Cynthia Andres_ 
- - Lean Software Development: An Agile Toolkit Agile Toolkit Mary Poppendieck, Tom Poppendieck
- - Team Geek: A Software Developer's Guide to Working Well with Others  Brian W. Fitzpatrick, Ben Collins-Sussman
+ - Lean Software Development: An Agile Toolkit Agile Toolkit _Mary Poppendieck, Tom Poppendieck_
+ - Team Geek: A Software Developer's Guide to Working Well with Others _Brian W. Fitzpatrick, Ben Collins-Sussman_
 
 ## Computer Science basics
  - Structure and Interpretation of Computer Programs _Hal Abelson's & Jerry Sussman's_ (freely available online)
