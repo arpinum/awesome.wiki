@@ -69,4 +69,5 @@
 
 ### Bitcoin
  - Mastering Bitcoin: Unlocking Digital Cryptocurrencies _Andreas M. Antonopoulos_
+ - The Internet of Money _Andreas M. Antonopoulos_
  - Bitcoin. La monnaie acéphale (FR) _Jacques Favier / Adli Takkal Bataille_
