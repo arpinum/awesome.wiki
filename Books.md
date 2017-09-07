@@ -7,7 +7,7 @@
  - The Mythical Man Month _F. Brooks_
  - Peopleware _T. Demarco & T. Lister_
  - Scrum & XP From the Trenches _H. Kniberg_ (freely available online)
- - The Art of Agile Development: Pragmatic Guide to Agile Software Development _Lisa Crispin & Janet Gregory_
+ - The Art of Agile Development: Pragmatic Guide to Agile Software Development _Shane Warden & James Shore_
  - Extreme Programming Explained: Embrace Change _Kent Beck & Cynthia Andres_ 
  - Lean Software Development: An Agile Toolkit Agile Toolkit _Mary Poppendieck, Tom Poppendieck_
  - Team Geek: A Software Developer's Guide to Working Well with Others _Brian W. Fitzpatrick, Ben Collins-Sussman_
